@@ -118,4 +118,7 @@ The Vision Test provides an approximate prescription based on visual acuity logi
 Always consult a certified ophthalmologist for a clinical diagnosis.
 
 👨‍💻 Contributors
-Arvind Choudhary - Lead Developer & AI Architect
+
+Arvind Choudhary - Backend developer
+Siva ram - Frontend developer
+Aman choudhary - Machine learning model developer
